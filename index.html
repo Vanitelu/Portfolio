@@ -366,6 +366,19 @@ section{position:relative;z-index:1;padding:100px 5%;}
 .fill-green{background:linear-gradient(90deg,var(--accent3),var(--accent));}
 .fill-purple{background:linear-gradient(90deg,var(--accent2),#a855f7);}
 
+.skill-chips{display:flex;flex-wrap:wrap;gap:8px;}
+.skill-chip{
+  font-size:0.74rem;padding:6px 14px;border-radius:20px;
+  font-family:'DM Mono',monospace;border:1px solid;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.skill-chip:hover{transform:translateY(-2px);}
+.chip-blue{background:rgba(0,229,255,0.08);border-color:rgba(0,229,255,0.3);color:var(--accent);}
+.chip-blue:hover{box-shadow:var(--glow);}
+.chip-purple{background:rgba(124,58,237,0.1);border-color:rgba(124,58,237,0.3);color:#a78bfa;}
+.chip-purple:hover{box-shadow:var(--glow2);}
+.chip-green{background:rgba(16,185,129,0.1);border-color:rgba(16,185,129,0.3);color:var(--accent3);}
+
 /* ===== PROJECTS ===== */
 .projects-grid{
   display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
@@ -687,69 +700,70 @@ footer span{color:var(--accent);}
       <div class="skill-group reveal from-bottom">
         <div class="skill-group-title">
           <div class="skill-group-icon icon-blue">💻</div>
-          Languages & Backend
+          Languages
         </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>Python (Pandas, NumPy, Scikit-Learn)</span><span class="skill-bar-pct">90%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-blue" data-pct="90"></div></div>
+        <div class="skill-chips">
+          <span class="skill-chip chip-blue">Python</span><span class="skill-chip chip-blue">SQL</span><span class="skill-chip chip-blue">C</span>
         </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>SQL / MySQL</span><span class="skill-bar-pct">82%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-blue" data-pct="82"></div></div>
+      </div>
+
+      <div class="skill-group reveal from-bottom" style="transition-delay:0.1s">
+        <div class="skill-group-title">
+          <div class="skill-group-icon icon-purple">🤖</div>
+          ML &amp; AI
         </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>Java / C</span><span class="skill-bar-pct">65%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-blue" data-pct="65"></div></div>
+        <div class="skill-chips">
+          <span class="skill-chip chip-purple">Computer Vision</span><span class="skill-chip chip-purple">Natural Language Processing (NLP)</span><span class="skill-chip chip-purple">Classification Models</span><span class="skill-chip chip-purple">Transfer Learning (ResNet-50)</span><span class="skill-chip chip-purple">GANs</span><span class="skill-chip chip-purple">Generative AI</span><span class="skill-chip chip-purple">Agentic AI</span><span class="skill-chip chip-purple">Prompt Engineering</span><span class="skill-chip chip-purple">Hugging Face</span><span class="skill-chip chip-purple">Diffusers</span><span class="skill-chip chip-purple">Gradio</span><span class="skill-chip chip-purple">Dify</span><span class="skill-chip chip-purple">OpenAI GPT</span><span class="skill-chip chip-purple">DALL·E</span>
         </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>HTML / CSS</span><span class="skill-bar-pct">70%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-blue" data-pct="70"></div></div>
+      </div>
+
+      <div class="skill-group reveal from-bottom" style="transition-delay:0.2s">
+        <div class="skill-group-title">
+          <div class="skill-group-icon icon-blue">🧰</div>
+          Libraries &amp; Frameworks
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip chip-blue">TensorFlow</span><span class="skill-chip chip-blue">Keras</span><span class="skill-chip chip-blue">Scikit-learn</span><span class="skill-chip chip-blue">Pandas</span><span class="skill-chip chip-blue">NumPy</span><span class="skill-chip chip-blue">Pillow</span><span class="skill-chip chip-blue">Django</span><span class="skill-chip chip-blue">Tkinter</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal from-bottom">
+        <div class="skill-group-title">
+          <div class="skill-group-icon icon-green">🧪</div>
+          Model Quality &amp; Data Ops
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip chip-green">Model Output Monitoring</span><span class="skill-chip chip-green">Error Analysis</span><span class="skill-chip chip-green">Data Curation &amp; Annotation</span><span class="skill-chip chip-green">Dataset QA</span>
         </div>
       </div>
 
       <div class="skill-group reveal from-bottom" style="transition-delay:0.1s">
         <div class="skill-group-title">
           <div class="skill-group-icon icon-green">📊</div>
-          Data & Visualization
+          Data &amp; BI
         </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>Power BI</span><span class="skill-bar-pct">85%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-green" data-pct="85"></div></div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>Excel</span><span class="skill-bar-pct">80%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-green" data-pct="80"></div></div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>EDA & Data Cleaning</span><span class="skill-bar-pct">88%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-green" data-pct="88"></div></div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>Tableau</span><span class="skill-bar-pct">55%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-green" data-pct="55"></div></div>
+        <div class="skill-chips">
+          <span class="skill-chip chip-green">Excel</span><span class="skill-chip chip-green">Power BI</span><span class="skill-chip chip-green">Tableau (Basic)</span><span class="skill-chip chip-green">EDA</span><span class="skill-chip chip-green">Data Cleaning</span><span class="skill-chip chip-green">Dashboards</span>
         </div>
       </div>
 
       <div class="skill-group reveal from-bottom" style="transition-delay:0.2s">
         <div class="skill-group-title">
-          <div class="skill-group-icon icon-purple">🤖</div>
-          AI & Generative AI
+          <div class="skill-group-icon icon-purple">🗄️</div>
+          Databases &amp; Tools
         </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>Machine Learning</span><span class="skill-bar-pct">80%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-purple" data-pct="80"></div></div>
+        <div class="skill-chips">
+          <span class="skill-chip chip-purple">MySQL</span><span class="skill-chip chip-purple">Google Colab</span><span class="skill-chip chip-purple">Hugging Face Spaces</span>
         </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>Generative AI / LLMs</span><span class="skill-bar-pct">78%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-purple" data-pct="78"></div></div>
+      </div>
+
+      <div class="skill-group reveal from-bottom">
+        <div class="skill-group-title">
+          <div class="skill-group-icon icon-blue">🧠</div>
+          Core Concepts
         </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>Hugging Face / Gradio</span><span class="skill-bar-pct">75%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-purple" data-pct="75"></div></div>
-        </div>
-        <div class="skill-bar-item">
-          <div class="skill-bar-label"><span>Prompt Engineering</span><span class="skill-bar-pct">85%</span></div>
-          <div class="skill-bar-track"><div class="skill-bar-fill fill-purple" data-pct="85"></div></div>
+        <div class="skill-chips">
+          <span class="skill-chip chip-blue">OOP</span><span class="skill-chip chip-blue">Data Structures</span><span class="skill-chip chip-blue">Problem Solving</span>
         </div>
       </div>
 
